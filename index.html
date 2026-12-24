@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seyana : l'appli française qui allège la charge mentale</title>
+<meta name="description" content="Seyana, l'appli française pour celles qui pensent à tout : tu écris en vrac, elle range ton agenda, tes courses et tes rappels, et te signale ce que tu allais oublier. 7 jours offerts.">
+<link rel="canonical" href="https://seyana.cgdapplication.fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Seyana : tu écris en vrac, elle range">
+<meta property="og:description" content="Une appli d'organisation qui marche même si tu es la seule à tout porter.">
+<meta property="og:url" content="https://seyana.cgdapplication.fr/">
+<meta property="og:image" content="https://seyana.cgdapplication.fr/assets/apercu-seyana.png">
+<meta name="theme-color" content="#120d33">
+<link rel="icon" href="assets/seyana-icone.png">
+<link rel="preload" href="assets/fonts/bricolage-bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/outils.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"MobileApplication","name":"Seyana : charge mentale","operatingSystem":"iOS, Android","applicationCategory":"LifestyleApplication","inLanguage":"fr-FR","description":"Appli française qui allège la charge mentale : on écrit tout en vrac à une assistante qui range l'agenda, les courses et les rappels, et signale ce qu'on allait oublier.","offers":[{"@type":"Offer","price":"4.99","priceCurrency":"EUR","description":"Abonnement mensuel, 7 jours d'essai"},{"@type":"Offer","price":"49.99","priceCurrency":"EUR","description":"Abonnement annuel, 7 jours d'essai"}],"publisher":{"@type":"Organization","name":"CGD Application"},"downloadUrl":["https://apps.apple.com/fr/app/id6830648835","https://play.google.com/store/apps/details?id=fr.cgdapplication.seyana"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Qu'est-ce que Seyana ?","acceptedAnswer":{"@type":"Answer","text":"Une appli française d'organisation pour les femmes qui portent la charge mentale. On lui écrit tout en vrac et son assistante range l'agenda, la liste de courses et les rappels. Elle signale aussi ce qu'on risque d'oublier : un anniversaire sans cadeau prévu, deux rendez-vous qui se chevauchent, un papier qui expire."}},
+{"@type":"Question","name":"Combien coûte Seyana ?","acceptedAnswer":{"@type":"Answer","text":"4,99 € par mois ou 49,99 € par an, avec 7 jours d'essai gratuit. L'abonnement se résilie depuis les réglages de l'App Store ou de Google Play. Il n'y a pas de publicité."}},
+{"@type":"Question","name":"Seyana marche-t-elle si le reste de la famille ne l'utilise pas ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Seyana est pensée pour la personne qui porte l'organisation, même seule. Elle peut envoyer la liste de courses à son ou sa partenaire en un geste."}},
+{"@type":"Question","name":"Seyana gère-t-elle la garde alternée et les vacances scolaires ?","acceptedAnswer":{"@type":"Answer","text":"Oui : elle connaît les vacances scolaires françaises par zone et le rythme de garde alternée, et signale un rendez-vous qui tombe un jour d'échange ou des vacances sans garde organisée."}}
+]}]}
+</script>
+<style>
+.hero{padding-top:30px;text-align:center;overflow-x:clip}
+.hero h1{font-size:clamp(46px,13vw,78px)}
+.boutons-hero{display:grid;gap:12px;max-width:380px;margin:26px auto 0}
+.telephones{position:relative;height:640px;margin:46px auto 10px;max-width:560px}
+.telephones::before{content:"";position:absolute;left:10%;right:10%;top:12%;bottom:0;border-radius:50%;background:radial-gradient(closest-side,rgba(124,92,255,.55),transparent);filter:blur(10px)}
+.tel{position:absolute;width:210px;border-radius:34px;padding:7px;background:linear-gradient(160deg,#3a2e7a,#1a1440);box-shadow:0 30px 70px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.18)}
+.tel img{display:block;width:100%;height:auto;border-radius:28px}
+.tel.c{left:50%;top:0;transform:translateX(-50%);z-index:3;width:230px}
+.tel.g{left:2%;top:70px;transform:rotate(-9deg);z-index:2;opacity:.92}
+.tel.d{right:2%;top:70px;transform:rotate(9deg);z-index:2;opacity:.92}
+.mascotte{position:absolute;right:0;bottom:0;width:110px;height:110px;border-radius:30px;z-index:4;box-shadow:0 20px 50px rgba(0,0,0,.45);transform:rotate(8deg)}
+.etincelle{position:absolute;color:var(--or);font-size:34px;z-index:4;text-shadow:0 0 18px rgba(245,199,106,.6)}
+@media(max-width:480px){.telephones{height:520px}.tel{width:170px}.tel.c{width:190px}.tel.g{left:-6%}.tel.d{right:-6%}.mascotte{width:86px;height:86px}}
+.nuit h2,.centre{text-align:center}
+.nuit p.chapeau{margin-bottom:26px}
+.post{background:#fff7e6;color:#2b2140;border-radius:22px;padding:24px 22px 18px;transform:rotate(-1.5deg);box-shadow:0 24px 60px rgba(0,0,0,.45);max-width:520px;margin:0 auto}
+.post h3{margin:0 0 10px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#8a5a1c}
+.post ul{list-style:none;margin:0;padding:0}
+.post li{display:flex;gap:12px;align-items:center;padding:8px 0;font-size:18px;position:relative;color:#5b5166}
+.post li::before{content:"";width:22px;height:22px;border-radius:7px;background:#7d6cff;flex:none}
+.post li span{position:relative}
+.post li span::after{content:"";position:absolute;left:-2px;right:-6px;top:52%;height:2.5px;background:#c451b6;border-radius:2px;transform:rotate(-1deg)}
+.demo{display:grid;gap:12px;max-width:560px;margin:0 auto}
+.bulle{background:var(--grad);color:#fff;border-radius:24px 24px 6px 24px;padding:18px 20px;font-size:19px;line-height:1.45;box-shadow:0 14px 40px rgba(110,72,240,.4)}
+.bulle small{display:block;font-size:14px;opacity:.85;margin-bottom:6px}
+.fleche{text-align:center;color:var(--lilas);font-size:15px;font-weight:700}
+.range{display:grid;gap:8px}
+.fiche{display:flex;gap:12px;align-items:center;background:var(--carte);border:1px solid var(--ligne);border-radius:18px;padding:12px 14px}
+.fiche .ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:20px;flex:none;background:rgba(255,255,255,.08)}
+.fiche b{display:block;font-size:17px}
+.fiche span{font-size:14.5px;color:var(--encre2)}
+.fiche.alerte{border-color:rgba(255,197,154,.55);background:linear-gradient(120deg,rgba(255,197,154,.14),rgba(242,145,201,.1))}
+.grille-f{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f{background:var(--carte);border:1px solid var(--ligne);border-radius:22px;padding:18px 16px}
+.f i{font-style:normal;font-size:26px;display:block;margin-bottom:8px}
+.f b{display:block;font-size:18px;line-height:1.15;margin-bottom:4px}
+.f span{font-size:14.5px;color:var(--encre2);line-height:1.4;display:block}
+.pour{font-size:19px;color:var(--encre2);text-align:center;max-width:30em;margin:0 auto}
+.pour strong{color:#fff}
+.outils-l{display:grid;gap:10px}
+.outils-l a{display:flex;gap:14px;align-items:center;background:var(--carte);border:1px solid var(--ligne);border-radius:22px;padding:16px;text-decoration:none}
+.outils-l a i{font-style:normal;font-size:26px;width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:rgba(255,255,255,.08);flex:none}
+.outils-l b{display:block;font-size:18px}
+.outils-l span span{color:var(--encre2);font-size:15px}
+</style>
+</head>
+<body>
+<header class="haut"><div class="wrap"><a class="marque" href="./"><img src="assets/seyana-icone.png" alt="" width="40" height="40">Seyana</a></div></header>
+<main>
+  <section class="wrap hero">
+    <div class="badge"><b>7 jours offerts</b>sur iPhone et Android</div>
+    <h1>Ta charge mentale, <span class="grad">enfin légère.</span></h1>
+    <p class="chapeau">Rendez-vous, courses, papiers, enfants, garde alternée… Tu écris tout en vrac, Seyana range et te le rappelle au bon moment.</p>
+    <div class="boutons-hero">
+      <a class="btn plein magasin" href="app/?c=presentation">Essayer Seyana 7 jours</a>
+      <a class="btn" href="test-charge-mentale/?s=presentation">Calcule ta charge mentale</a>
+    </div>
+    <ul class="garanties"><li>Disponible maintenant</li><li>Appli française</li><li>Sans publicité</li></ul>
+    <div class="telephones" aria-hidden="true">
+      <div class="tel g"><img src="assets/ecrans/agenda.jpg" alt="" width="390" height="844" loading="lazy"></div>
+      <div class="tel c"><img src="assets/ecrans/accueil.jpg" alt="" width="390" height="844"></div>
+      <div class="tel d"><img src="assets/ecrans/courses.jpg" alt="" width="390" height="844" loading="lazy"></div>
+      <img class="mascotte" src="assets/seyana-icone.png" alt="" width="110" height="110">
+      <span class="etincelle" style="left:6%;top:30px">✦</span><span class="etincelle" style="right:12%;top:-6px;font-size:24px">✦</span>
+    </div>
+  </section>
+
+  <section class="wrap bloc nuit">
+    <span class="sur centre">Il est 23 h…</span>
+    <h2>Tout le monde dort. Toi, ta tête tourne encore.</h2>
+    <p class="chapeau centre">Le vaccin, la cantine, le cadeau, les couches, le dentiste… Cette liste invisible, c'est la charge mentale. Seyana la sort de ta tête et s'en souvient à ta place.</p>
+    <div class="post">
+      <h3>Dans ma tête ce soir</h3>
+      <ul><li><span>Payer la cantine avant vendredi</span></li><li><span>Vaccin de Léa, appeler le pédiatre</span></li><li><span>Plus de couches, plus de lait</span></li><li><span>Cadeau pour l'anniversaire de samedi</span></li><li><span>Planning de garde des vacances</span></li></ul>
+    </div>
+  </section>
+
+  <section class="wrap bloc">
+    <span class="sur centre">Comme tu parles</span>
+    <h2 class="centre">Tu écris en vrac. Elle range.</h2>
+    <div class="demo" aria-label="Exemple : un message en vrac et ce que Seyana en fait">
+      <div class="bulle"><small>Tu écris</small>Dentiste de Léo jeudi 17h, plus de lait ni de couches, anniversaire de maman samedi, payer la cantine avant vendredi</div>
+      <div class="fleche" aria-hidden="true">Seyana range ↓</div>
+      <div class="range">
+        <div class="fiche"><span class="ic" aria-hidden="true">📅</span><div><b>Dentiste de Léo</b><span>Agenda, jeudi à 17h</span></div></div>
+        <div class="fiche"><span class="ic" aria-hidden="true">🛒</span><div><b>Lait, couches</b><span>Liste de courses</span></div></div>
+        <div class="fiche"><span class="ic" aria-hidden="true">🎂</span><div><b>Anniversaire de maman</b><span>Samedi, et chaque année</span></div></div>
+        <div class="fiche"><span class="ic" aria-hidden="true">✅</span><div><b>Payer la cantine</b><span>À faire jeudi, la veille</span></div></div>
+        <div class="fiche alerte"><span class="ic" aria-hidden="true">💡</span><div><b>Et le cadeau pour maman ?</b><span>Seyana te propose un rappel mercredi</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap bloc" aria-labelledby="t-tout">
+    <span class="sur centre">Tout au même endroit</span>
+    <h2 id="t-tout" class="centre">Une seule appli au lieu de dix post-it.</h2>
+    <div class="grille-f">
+      <div class="f"><i aria-hidden="true">📅</i><b>Agenda et rappels</b><span>Tout ce qui compte, avec un rappel au bon moment.</span></div>
+      <div class="f"><i aria-hidden="true">🛒</i><b>Repas et courses</b><span>Le planning repas et la liste, à envoyer en un geste.</span></div>
+      <div class="f"><i aria-hidden="true">👧</i><b>Enfants et garde</b><span>Chez qui sont les enfants, l'école, les vacances de ta zone.</span></div>
+      <div class="f"><i aria-hidden="true">📄</i><b>Papiers</b><span>Les échéances, avec une alerte avant qu'elles expirent.</span></div>
+      <div class="f"><i aria-hidden="true">💶</i><b>Budget</b><span>Ce qu'il te reste, jusqu'à la fin du mois.</span></div>
+      <div class="f"><i aria-hidden="true">🌿</i><b>Prendre soin de moi</b><span>Humeur, sommeil et une pause adaptée à ta journée.</span></div>
+    </div>
+  </section>
+
+  <section class="wrap bloc">
+    <span class="sur centre">Pour qui</span>
+    <h2 class="centre">Celle qui pense à tout.</h2>
+    <p class="pour">Avec ou sans enfants, en couple ou seule : si c'est toi qui retiens les rendez-vous, les anniversaires et ce qui manque dans le frigo, <strong>Seyana est faite pour toi.</strong> Personne d'autre n'a besoin de l'installer.</p>
+  </section>
+
+  <div class="wrap">
+    <aside class="seyana">
+      <div class="l"><img src="assets/seyana-icone.png" alt="" width="56" height="56"><h2>Essaie Seyana 7 jours</h2></div>
+      <p>Ce soir, écris-lui ta semaine en vrac : tout sera rangé en 30 secondes.</p>
+      <a class="go magasin" href="app/?c=presentation" rel="noopener">Essayer Seyana 7 jours</a>
+      <span class="sous">Gratuit pendant 7 jours, puis 4,99 € par mois ou 49,99 € par an. Sans engagement.</span>
+    </aside>
+
+    <section class="bloc" aria-labelledby="t-outils">
+      <h2 id="t-outils">Nos outils gratuits</h2>
+      <div class="outils-l">
+        <a href="calendrier-garde-alternee-2027/"><i aria-hidden="true">📅</i><span><b>Calendrier de garde alternée 2027</b><span>Toute l'année en 1 minute, vacances comprises.</span></span></a>
+        <a href="test-charge-mentale/?s=presentation"><i aria-hidden="true">🧠</i><span><b>Quel est ton score de charge mentale&nbsp;?</b><span>10 phrases, 1 minute.</span></span></a>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="t-faq">
+      <h2 id="t-faq">Questions fréquentes</h2>
+      <details><summary>Combien coûte Seyana ?</summary><div class="c"><p>4,99 € par mois ou 49,99 € par an, avec 7 jours d'essai gratuit. L'abonnement se résilie depuis les réglages de l'App Store ou de Google Play. Il n'y a pas de publicité.</p></div></details>
+      <details><summary>Ça marche si mon conjoint ne l'utilise pas ?</summary><div class="c"><p>Oui, c'est même le cas prévu. Tu peux lui envoyer la liste de courses ou le planning en un geste.</p></div></details>
+      <details><summary>Elle gère la garde alternée et les vacances scolaires ?</summary><div class="c"><p>Oui. Elle connaît les vacances par zone et ton rythme de garde, affiche chez qui sont les enfants chaque jour et te rappelle chaque changement. Tu peux aussi créer gratuitement ton <a href="calendrier-garde-alternee-2027/">calendrier de garde alternée 2027</a>.</p></div></details>
+      <details><summary>Que devient ce que j'écris à l'assistante ?</summary><div class="c"><p>L'assistante passe par Mistral AI, une entreprise française, seulement si tu l'as autorisé. Ton cycle et la santé de tes enfants ne lui sont jamais envoyés. Tout est détaillé dans la <a href="https://newdiepro-maker.github.io/seyana-legal/">politique de confidentialité</a>.</p></div></details>
+      <details><summary>Sur quels téléphones, dans quels pays ?</summary><div class="c"><p>Sur iPhone et Android, en France, en Belgique, en Suisse et au Luxembourg.</p></div></details>
+    </section>
+  </div>
+</main>
+<footer class="pied"><div class="wrap">
+  Seyana est éditée par CGD Application.
+  <nav><a href="test-charge-mentale/">Test de charge mentale</a><a href="calendrier-garde-alternee-2027/">Calendrier de garde alternée 2027</a><a href="outils/">Tous les outils</a><a href="https://newdiepro-maker.github.io/seyana-legal/">Confidentialité</a></nav>
+</div></footer>
+<script>
+(function(){
+  var SB = 'https://tgfmqneagykbdyczqnpo.supabase.co', KEY = 'sb_publishable_HDzouNU4pedFqgHc4j3v0Q_2TNoCS6N';
+  function track(ev){ try{ fetch(SB + '/rest/v1/rpc/track_event', {method:'POST', headers:{'apikey':KEY,'Content-Type':'application/json'}, body:JSON.stringify({p_event:ev, p_platform:'web'}), keepalive:true}).catch(function(){}); }catch(e){} }
+  var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document), and = /Android/.test(ua);
+  var href = ios ? 'https://apps.apple.com/fr/app/id6830648835' : and ? 'https://play.google.com/store/apps/details?id=fr.cgdapplication.seyana&referrer=' + encodeURIComponent('utm_source=site&utm_campaign=presentation') : 'app/?c=presentation';
+  document.querySelectorAll('.magasin').forEach(function(a){ a.href = href; a.addEventListener('click', function(){ track(and ? 'site_clic_play' : 'site_clic_appstore'); }); });
+  track('page_alt_vu');
+})();
+</script>
+</body>
+</html>

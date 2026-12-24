@@ -1,0 +1,83 @@
+/* Seyana · outils gratuits : ambiance « nuit Seyana » (même univers que l'appli et la page d'avant-première) */
+@font-face{font-family:"Bricolage";src:url("fonts/bricolage-regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Bricolage";src:url("fonts/bricolage-bold.woff") format("woff");font-weight:700;font-display:swap}
+:root{
+  --nuit:#0d0a24; --nuit2:#17113d;
+  --carte:rgba(255,255,255,.06); --carte2:rgba(255,255,255,.1); --ligne:rgba(255,255,255,.13); --ligne2:rgba(255,255,255,.08);
+  --encre:#fff; --encre2:#d3ccf5; --encre3:#9d96c7;
+  --lilas:#a99dff; --rose:#f291c9; --peche:#ffc59a; --or:#f5c76a;
+  --grad:linear-gradient(100deg,#8c7cff 0%,#5d40e6 52%,#c451b6 100%);
+  --grad-texte:linear-gradient(95deg,#b8a9ff 0%,#f291c9 55%,#ffc59a 100%);
+  --vert:#3fd0a0; --ambre:#ffb454; --corail:#ff6f91;
+  --rayon:26px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--nuit);overflow-x:hidden}
+body{margin:0;min-height:100vh;color:var(--encre);font:17px/1.55 "Bricolage",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(70% 45% at 50% -8%,rgba(122,92,255,.55),transparent 70%),
+  radial-gradient(55% 40% at 105% 35%,rgba(196,81,182,.22),transparent 70%),
+  radial-gradient(60% 40% at -10% 80%,rgba(93,64,230,.25),transparent 70%),
+  linear-gradient(180deg,#120d33 0%,var(--nuit) 45%,#09071a 100%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55;background-image:
+  radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 78% 12%,#fff,transparent),
+  radial-gradient(1.2px 1.2px at 64% 42%,#fff,transparent),radial-gradient(1px 1px at 30% 66%,#fff,transparent),
+  radial-gradient(1.4px 1.4px at 88% 74%,#fff,transparent),radial-gradient(1px 1px at 8% 88%,#fff,transparent),
+  radial-gradient(1px 1px at 52% 90%,#fff,transparent)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--peche);outline-offset:3px;border-radius:10px}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+
+.haut{padding:20px 0 0}
+.marque{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.01em;color:#fff}
+.marque img{width:40px;height:40px;border-radius:12px;box-shadow:0 6px 18px rgba(124,92,255,.45)}
+h1{font-size:clamp(38px,10.5vw,64px);line-height:.98;letter-spacing:-.045em;margin:0 0 16px;font-weight:700}
+h2{font-size:clamp(26px,6.6vw,36px);line-height:1.05;letter-spacing:-.035em;margin:0 0 14px;font-weight:700}
+.grad{background:var(--grad-texte);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sur{display:block;font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:10px}
+.intro{padding-top:34px;padding-bottom:8px;text-align:center}
+.chapeau{margin:0 auto;color:var(--encre2);font-size:19px;line-height:1.5;max-width:30em}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ligne);background:rgba(255,255,255,.05);border-radius:99px;padding:5px 16px 5px 5px;font-size:15.5px;color:#fff;margin-bottom:22px}
+.badge b{background:linear-gradient(95deg,#f291c9,#ffc59a);color:#2a1238;border-radius:99px;padding:5px 12px;font-size:15px}
+.garanties{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin:18px 0 0;padding:0;list-style:none}
+.garanties li{display:inline-flex;align-items:center;gap:7px;font-size:16px;color:var(--encre2)}
+.garanties li::before{content:"✦";color:var(--or);font-size:15px}
+.bloc{margin-top:48px}
+.carte{background:var(--carte);border:1px solid var(--ligne);border-radius:var(--rayon);padding:22px 20px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.aide{color:var(--encre3);font-size:15px;margin:8px 0 0}
+
+.btn{min-height:58px;border-radius:99px;padding:0 26px;font-weight:700;font-size:17.5px;border:1px solid var(--ligne);background:rgba(255,255,255,.06);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn.plein{background:var(--grad);border-color:transparent;box-shadow:0 14px 40px rgba(110,72,240,.45),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.large{width:100%}
+.btn svg{width:20px;height:20px;flex:none}
+.lien{border:0;background:none;padding:8px 0;font-weight:700;color:var(--encre2);text-decoration:underline;text-underline-offset:3px;font-size:16px}
+
+.seyana{margin:48px 0 0;border-radius:30px;padding:26px 22px;background:linear-gradient(160deg,rgba(124,92,255,.35),rgba(196,81,182,.22));border:1px solid rgba(255,255,255,.16);display:grid;gap:14px;position:relative;overflow:hidden}
+.seyana::before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,197,154,.35),transparent);pointer-events:none}
+.seyana .l{display:flex;gap:14px;align-items:center}
+.seyana img{width:56px;height:56px;border-radius:16px;flex:none;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.seyana h2{margin:0;font-size:25px;line-height:1.12;color:#fff}
+.seyana p{margin:0;color:#ebe6ff;font-size:16.5px}
+.seyana .go{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border-radius:99px;background:#fff;color:#2a1866;font-weight:700;text-decoration:none;font-size:17px;justify-self:start;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.seyana .sous{font-size:14.5px;color:#d9d2ff}
+
+.faq{margin-top:48px}
+.faq details{background:var(--carte);border:1px solid var(--ligne);border-radius:20px;margin-bottom:10px}
+.faq summary{cursor:pointer;padding:17px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--lilas)}
+.faq details[open] summary::after{content:"−"}
+.faq .c{padding:0 18px 16px;color:var(--encre2);font-size:16px}
+.faq .c p{margin:0 0 10px}
+.faq .c p:last-child{margin:0}
+.faq a{color:var(--peche)}
+
+.pied{padding:40px 0 70px;color:var(--encre3);font-size:14.5px}
+.pied nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#fff;color:#1a1340;padding:12px 18px;border-radius:14px;font-size:15px;font-weight:700;opacity:0;pointer-events:none;transition:.2s;z-index:30;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

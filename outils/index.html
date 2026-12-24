@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Outils gratuits contre la charge mentale — Seyana</title>
+<meta name="description" content="Des outils gratuits pour alléger la charge mentale : calendrier de garde alternée 2027 à imprimer, test de charge mentale en 1 minute.">
+<link rel="canonical" href="https://seyana.cgdapplication.fr/outils/">
+<meta property="og:title" content="Outils gratuits contre la charge mentale">
+<meta property="og:image" content="https://seyana.cgdapplication.fr/assets/apercu-seyana.png">
+<meta name="theme-color" content="#120d33">
+<link rel="icon" href="../assets/seyana-icone.png">
+<link rel="stylesheet" href="../assets/outils.css">
+<style>
+.liste{display:grid;gap:12px;margin-top:24px}
+.liste a{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;background:var(--carte);border:1px solid var(--ligne);border-radius:18px;padding:18px 16px;text-decoration:none;transition:border-color .15s}
+.liste a:hover{border-color:var(--lilas)}
+.liste .ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:26px;background:rgba(255,255,255,.08)}
+.liste b{display:block;font-size:19px}
+.liste span span{color:var(--encre2);font-size:15.5px}
+</style>
+</head>
+<body>
+<header class="haut"><div class="wrap"><a class="marque" href="../"><img src="../assets/seyana-icone.png" alt="" width="40" height="40">Seyana</a></div></header>
+<main class="wrap">
+  <div class="intro">
+    <span class="sur">Les outils gratuits</span>
+    <h1>Des outils pour <span class="grad">souffler un peu.</span></h1>
+    <p class="chapeau">Sans inscription, à utiliser tout de suite sur ton téléphone.</p>
+  </div>
+  <div class="liste">
+    <a href="../calendrier-garde-alternee-2027/"><span class="ic" aria-hidden="true">📅</span><span><b>Calendrier de garde alternée 2027</b><span>Toute l'année en 1 minute, vacances partagées comprises. À imprimer ou à ajouter à ton agenda.</span></span></a>
+    <a href="../test-charge-mentale/"><span class="ic" aria-hidden="true">🧠</span><span><b>Quel est ton score de charge mentale&nbsp;?</b><span>10 phrases, 1 minute, et ce qui pèse le plus chez toi.</span></span></a>
+    <a href="../"><span class="ic" aria-hidden="true">💜</span><span><b>Découvrir Seyana</b><span>L'appli qui range tout ce que tu lui écris en vrac, et te dit ce que tu allais oublier.</span></span></a>
+  </div>
+  <aside class="seyana">
+    <div class="l"><img src="../assets/seyana-icone.png" alt="" width="52" height="52"><h2>Seyana range tout pour toi</h2></div>
+    <p>Tu lui écris ta semaine en vrac, elle range ton agenda, tes courses et tes rappels, et te dit ce que tu allais oublier. 7 jours offerts.</p>
+    <a class="go magasin" href="../app/?c=outils" rel="noopener">Essayer Seyana 7 jours</a>
+    <span class="sous">Gratuit pendant 7 jours, sur iPhone et Android.</span>
+  </aside>
+</main>
+<footer class="pied"><div class="wrap">Seyana est éditée par CGD Application. <nav><a href="https://newdiepro-maker.github.io/seyana-legal/">Confidentialité</a></nav></div></footer>
+<script>
+(function(){
+  var SB = 'https://tgfmqneagykbdyczqnpo.supabase.co', KEY = 'sb_publishable_HDzouNU4pedFqgHc4j3v0Q_2TNoCS6N';
+  function track(ev){ try{ fetch(SB + '/rest/v1/rpc/track_event', {method:'POST', headers:{'apikey':KEY,'Content-Type':'application/json'}, body:JSON.stringify({p_event:ev, p_platform:'web'}), keepalive:true}).catch(function(){}); }catch(e){} }
+  var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document), and = /Android/.test(ua);
+  var href = ios ? 'https://apps.apple.com/fr/app/id6830648835' : and ? 'https://play.google.com/store/apps/details?id=fr.cgdapplication.seyana&referrer=' + encodeURIComponent('utm_source=site&utm_campaign=outils') : '../app/?c=outils';
+  document.querySelectorAll('.magasin').forEach(function(a){ a.href = href; a.addEventListener('click', function(){ track(and ? 'site_clic_play' : 'site_clic_appstore'); }); });
+})();
+</script>
+</body>
+</html>

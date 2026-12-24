@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calendrier de garde alternée 2027 gratuit — zones A, B, C, à imprimer</title>
+<meta name="description" content="Ton calendrier de garde alternée 2027 en 1 minute : une semaine sur deux, 2-2-3, 2-2-5-5, un week-end sur deux ou sur mesure, vacances scolaires partagées (zones A, B, C). Gratuit, sans inscription, à imprimer ou à ajouter à ton agenda.">
+<link rel="canonical" href="https://seyana.cgdapplication.fr/calendrier-garde-alternee-2027/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Calendrier de garde alternée 2027 gratuit (zones A, B, C)">
+<meta property="og:description" content="Toute l'année 2027, vacances scolaires partagées comprises, en 1 minute. Gratuit, à imprimer.">
+<meta property="og:url" content="https://seyana.cgdapplication.fr/calendrier-garde-alternee-2027/">
+<meta property="og:image" content="https://seyana.cgdapplication.fr/calendrier-garde-alternee-2027/apercu.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120d33">
+<link rel="icon" href="../assets/seyana-icone.png">
+<link rel="preload" href="../assets/fonts/bricolage-bold.woff" as="font" type="font/woff" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Calendrier de garde alternée 2027","url":"https://seyana.cgdapplication.fr/calendrier-garde-alternee-2027/","applicationCategory":"LifestyleApplication","operatingSystem":"Tous","inLanguage":"fr-FR","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"CGD Application (Seyana)"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Quel rythme de garde alternée choisir ?","acceptedAnswer":{"@type":"Answer","text":"Une semaine sur deux est le plus simple à suivre. Le 2-2-3 évite aux jeunes enfants de rester plus de trois jours sans voir un parent. Le 2-2-5-5 garde les mêmes jours de semaine pour chaque parent, pratique pour les activités."}},
+{"@type":"Question","name":"Comment sont partagées les vacances scolaires en garde alternée ?","acceptedAnswer":{"@type":"Answer","text":"Le plus souvent, chaque période de vacances est coupée en deux : un parent a la première moitié les années impaires, l'autre les années paires. L'été est parfois partagé par quinzaines. Le jugement ou la convention parentale reste la référence."}},
+{"@type":"Question","name":"Quelles sont les vacances scolaires 2027 ?","acceptedAnswer":{"@type":"Answer","text":"Hiver : zone A du 13 février au 1er mars, zone B du 20 février au 8 mars, zone C du 6 au 22 février. Printemps : zone A du 10 au 26 avril, zone B du 17 avril au 3 mai, zone C du 3 au 19 avril. Été à partir du 3 juillet, Toussaint du 23 octobre au 8 novembre, Noël du 18 décembre 2027 au 3 janvier 2028."}}
+]}
+</script>
+<link rel="stylesheet" href="../assets/outils.css">
+<style>
+:root{--vac:#f5c76a;--ca:#8f7dff;--ta:#fff;--cb:#ffb27a;--tb:#2a1238}
+.large{max-width:1080px}
+.intro{text-align:center}
+.intro .chapeau{margin-bottom:0}
+/* étapes */
+.etape{background:var(--carte);border:1px solid var(--ligne);border-radius:var(--rayon);padding:24px 18px 22px;margin-top:20px}
+.etape-tete{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:700;font-size:17px;box-shadow:0 6px 18px rgba(110,72,240,.45)}
+.etape h2{margin:2px 0 0;font-size:24px;line-height:1.12}
+.etape-tete p{margin:6px 0 0;color:var(--encre2);font-size:15.5px}
+.q{font-weight:700;margin:20px 0 10px;font-size:16.5px}
+.q:first-child{margin-top:0}
+/* rythmes */
+.rythmes{display:grid;gap:10px}
+.rythme{display:block;width:100%;text-align:left;background:rgba(255,255,255,.04);border:1px solid var(--ligne);border-radius:20px;padding:16px 16px 15px;position:relative;color:#fff;transition:border-color .15s,box-shadow .15s}
+.rythme:hover{border-color:rgba(255,255,255,.3)}
+.rythme[aria-checked="true"]{border-color:var(--lilas);box-shadow:0 0 0 1px var(--lilas),0 12px 34px rgba(110,72,240,.3);background:rgba(124,92,255,.12)}
+.rythme .t{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.rythme b{font-size:19px}
+.rythme .rond{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid rgba(255,255,255,.35);display:grid;place-items:center;align-self:center}
+.rythme[aria-checked="true"] .rond{border-color:transparent;background:var(--grad)}
+.rythme[aria-checked="true"] .rond::after{content:"";width:8px;height:8px;border-radius:50%;background:#fff}
+.rythme .d{display:block;color:var(--encre2);font-size:15px;margin:4px 0 12px;line-height:1.4}
+.bande14{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;max-width:320px}
+.bande14 span{height:22px;border-radius:6px;font-size:11px;line-height:22px;text-align:center;font-weight:700}
+.bande14 .l{background:none;height:auto;line-height:1.2;color:var(--encre3);font-weight:400}
+.bande14 .a{background:var(--ca);color:var(--ta)}.bande14 .b{background:var(--cb);color:var(--tb)}
+.sem{display:block;font-size:12.5px;color:var(--encre3);margin:6px 0 3px}
+.sem:first-of-type{margin-top:0}
+.detail{margin:-6px 0 0;padding:18px 16px 16px;border:1px solid var(--lilas);border-top:0;border-radius:0 0 20px 20px;background:rgba(124,92,255,.08)}
+.rythme.avec-detail[aria-checked="true"]{border-bottom-left-radius:0;border-bottom-right-radius:0}
+/* choix */
+.choix{display:flex;flex-wrap:wrap;gap:8px}
+.choix button{min-height:48px;padding:9px 18px;border-radius:99px;border:1px solid var(--ligne);background:rgba(255,255,255,.05);font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:8px;color:#fff}
+.choix button[aria-pressed="true"]{border-color:transparent;background:var(--grad);box-shadow:0 8px 24px rgba(110,72,240,.4)}
+.choix button i{width:12px;height:12px;border-radius:4px;flex:none}
+.choix.pleine{display:grid;grid-template-columns:1fr 1fr}
+.choix.pleine button{justify-content:center}
+.choix .petit{font-weight:400;font-size:13.5px;opacity:.85;display:block}
+.choix.col{display:grid;grid-template-columns:1fr}
+.choix.col button{flex-direction:column;align-items:flex-start;gap:0;text-align:left;border-radius:18px;padding:12px 18px}
+/* sur mesure */
+.edit14{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.edit14 button{height:54px;border-radius:12px;border:0;font-weight:700;font-size:13px;line-height:1.1;padding:0}
+.edit14 .a{background:var(--ca);color:var(--ta)}.edit14 .b{background:var(--cb);color:var(--tb)}
+.edit14 small{display:block;font-size:15px;margin-top:2px}
+/* parents */
+.parent{display:grid;gap:8px;margin-bottom:16px}
+.parent label{font-weight:700;font-size:16.5px}
+.parent input,select{width:100%;height:54px;border:1px solid var(--ligne);border-radius:16px;padding:0 16px;font-size:17px;background:rgba(0,0,0,.25);color:#fff}
+select{width:auto;min-width:120px}
+select option{color:#000}
+.parent input:focus,select:focus{border-color:var(--lilas);outline:none;box-shadow:0 0 0 3px rgba(169,157,255,.25)}
+.teintes{display:flex;gap:10px;flex-wrap:wrap}
+.teintes button{width:36px;height:36px;border-radius:50%;border:3px solid rgba(13,10,36,.9);box-shadow:0 0 0 1px var(--ligne);padding:0}
+.teintes button[aria-pressed="true"]{box-shadow:0 0 0 3px #fff}
+.teintes button:disabled{display:none}
+details.zones{margin-top:12px;font-size:15px}
+details.zones summary{cursor:pointer;font-weight:700;color:var(--lilas);text-decoration:underline;text-underline-offset:3px}
+details.zones p{margin:8px 0 0;color:var(--encre2)}
+/* résultat */
+.resultat{margin-top:44px;padding:32px 0 34px;background:linear-gradient(180deg,rgba(124,92,255,.1),rgba(255,255,255,.02));border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne)}
+.resultat h2{font-size:clamp(32px,8vw,46px);margin:0 0 8px}
+.resume{color:var(--encre2);margin:0 0 16px;font-size:16.5px}
+.legende{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 16px;padding:0;list-style:none;font-size:15px;color:var(--encre2)}
+.legende li{display:flex;align-items:center;gap:8px}
+.legende i{width:18px;height:18px;border-radius:6px;flex:none}
+.legende .ia{background:var(--ca)}.legende .ib{background:var(--cb)}
+.legende .iv{background:none;border-bottom:4px solid var(--vac);border-radius:0;height:12px;margin-top:-4px}
+.prochain{background:rgba(255,255,255,.06);border:1px solid var(--ligne);border-radius:18px;padding:14px 16px;margin:0 0 20px;font-size:17px;color:var(--encre2)}
+.prochain b{color:#fff}
+.prochain:empty{display:none}
+.vues{display:inline-grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.06);border:1px solid var(--ligne);border-radius:99px;padding:4px;gap:4px;margin-bottom:18px}
+.vues button{border:0;background:none;border-radius:99px;padding:9px 18px;font-weight:700;font-size:15px;color:var(--encre2)}
+.vues button[aria-pressed="true"]{background:#fff;color:#1a1340}
+.nav-mois{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;max-width:520px}
+.nav-mois h3{margin:0;font-size:26px;letter-spacing:-.03em;text-transform:capitalize}
+.nav-mois button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ligne);background:rgba(255,255,255,.06);color:#fff;font-size:24px;line-height:1;display:grid;place-items:center}
+.nav-mois button:disabled{opacity:.3;cursor:default}
+.grille{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:520px}
+.grille .js{text-align:center;font-size:13px;color:var(--encre3);padding-bottom:2px}
+.grille .j{position:relative;border:0;border-radius:12px;aspect-ratio:1/1.02;font-weight:700;font-size:17px;display:flex;align-items:flex-start;justify-content:flex-start;padding:7px 8px;line-height:1}
+.grille .j.a{background:var(--ca);color:var(--ta)}.grille .j.b{background:var(--cb);color:var(--tb)}
+.grille .j.v::after{content:"";position:absolute;left:7px;right:7px;bottom:7px;height:5px;border-radius:3px;background:var(--vac);box-shadow:0 0 0 2px rgba(13,10,36,.55)}
+.grille .j.fe span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.grille .j.x{box-shadow:inset 0 0 0 3px #fff}
+.grille .j.auj{outline:3px solid #fff;outline-offset:2px}
+.notes-mois{max-width:520px;margin:16px 0 0;padding:0;list-style:none;font-size:15.5px;color:var(--encre2)}
+.notes-mois li{padding:10px 0;border-top:1px solid var(--ligne2);display:flex;gap:10px}
+.notes-mois li b{color:#fff}
+.notes-mois .pt{flex:none;width:10px;height:10px;border-radius:3px;margin-top:7px}
+.astuce{font-size:15px;color:var(--encre2);margin:12px 0 0;max-width:520px}
+.astuce button{border:0;background:none;padding:0;text-decoration:underline;font-weight:700;color:var(--peche)}
+.annee{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 14px}
+@media(min-width:620px){.annee{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.annee{grid-template-columns:repeat(4,1fr)}}
+.mini h4{margin:0 0 6px;font-size:16px;text-transform:capitalize}
+.mini .g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.mini .g span{position:relative;font-size:10.5px;text-align:center;line-height:20px;border-radius:5px;font-weight:700}
+.mini .g .js{color:var(--encre3);font-weight:400}
+.mini .g .a{background:var(--ca);color:var(--ta)}.mini .g .b{background:var(--cb);color:var(--tb)}
+.mini .g .v{box-shadow:inset 0 -3px 0 var(--vac)}
+.mini .g .fe{text-decoration:underline}
+.mini .g .x{box-shadow:inset 0 0 0 2px #fff}
+.mini .g .v.x{box-shadow:inset 0 0 0 2px #fff,inset 0 -4px 0 var(--vac)}
+.actions{display:grid;gap:10px;margin-top:26px;max-width:520px}
+@media(min-width:620px){.actions{grid-template-columns:repeat(2,auto);justify-content:start;max-width:none}}
+.btn.seyana-btn{border-color:rgba(255,197,154,.6);background:linear-gradient(120deg,rgba(255,197,154,.14),rgba(242,145,201,.12))}
+.btn.seyana-btn svg{color:var(--peche)}
+.rappel{font-size:14px;color:var(--encre3);margin:16px 0 0}
+dialog.feuille{border:1px solid var(--ligne);padding:0;margin:auto auto 0;width:100%;max-width:560px;border-radius:30px 30px 0 0;background:linear-gradient(180deg,#221a55,#120d33);color:#fff;box-shadow:0 -10px 50px rgba(0,0,0,.6)}
+@media(min-width:620px){dialog.feuille{margin:auto;border-radius:30px}}
+dialog.feuille::backdrop{background:rgba(5,4,15,.7)}
+.feuille .in{padding:24px 22px calc(24px + env(safe-area-inset-bottom))}
+.feuille .tete{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.feuille .tete img{width:52px;height:52px;border-radius:15px}
+.feuille h2{margin:0;font-size:24px;line-height:1.1}
+.feuille .x{margin-left:auto;align-self:flex-start;border:0;background:rgba(255,255,255,.1);color:#fff;width:40px;height:40px;border-radius:50%;font-size:22px;line-height:1;flex:none}
+.feuille .intro-f{color:var(--encre2);margin:0 0 14px;font-size:16px}
+.feuille ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px}
+.feuille li{display:flex;gap:12px;align-items:flex-start;font-size:16px;color:var(--encre2)}
+.feuille li b{color:#fff}
+.feuille li i{flex:none;width:34px;height:34px;border-radius:11px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-style:normal;font-size:17px}
+.feuille .go{display:flex;width:100%;min-height:58px;border-radius:99px;align-items:center;justify-content:center;background:var(--grad);color:#fff;font-weight:700;font-size:17.5px;text-decoration:none;box-shadow:0 14px 40px rgba(110,72,240,.45)}
+.feuille .sous{text-align:center;color:var(--encre3);font-size:14px;margin:10px 0 0}
+.faq table{width:100%;border-collapse:collapse;font-size:14.5px}
+.faq th,.faq td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--ligne2);vertical-align:top}
+.faq th{color:#fff}
+.pied{padding-bottom:110px}
+.flottant{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:20;display:flex;justify-content:center;transition:transform .25s,opacity .25s}
+.flottant button{min-height:54px;border:0;border-radius:99px;padding:0 26px;background:var(--grad);color:#fff;font-weight:700;font-size:16.5px;box-shadow:0 12px 34px rgba(110,72,240,.55)}
+.flottant.cache{transform:translateY(140%);opacity:0;pointer-events:none}
+.toast{bottom:92px}
+.impr{display:none}
+@media print{
+  @page{size:A4 landscape;margin:10mm}
+  html,body{background:#fff!important;color:#111;font-size:12px}
+  body::before,body::after{display:none}
+  body *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .haut,.intro,.etapes,.seyana,.faq,.pied,.flottant,.toast,.vues,#vueMois,.actions,.rappel,.astuce,.prochain{display:none!important}
+  .resultat{border:0;padding:0;margin:0;background:none}
+  .resultat h2{font-size:20px;color:#111}
+  .resume,.legende{color:#333}
+  .mini h4{color:#111}
+  .mini .g .js{color:#555}
+  .impr{display:block;font-size:11px;color:#555;margin-top:8px}
+  #vueAnnee{display:grid!important;grid-template-columns:repeat(4,1fr);gap:10px 14px}
+  .mini .g span{line-height:17px;font-size:9.5px}
+  .wrap{max-width:none;padding:0}
+}
+</style>
+</head>
+<body>
+<header class="haut"><div class="wrap large">
+  <a class="marque" href="../"><img src="../assets/seyana-icone.png" alt="" width="40" height="40">Seyana</a>
+</div></header>
+
+<main>
+  <div class="wrap intro">
+    <div class="badge"><b>Gratuit</b>zones A, B et C</div>
+    <h1>Ton calendrier de garde 2027, <span class="grad">prêt en 1 minute.</span></h1>
+    <p class="chapeau">Réponds à 3 questions : toute l'année se remplit, vacances scolaires comprises. Imprime-le, ajoute-le à ton agenda ou envoie-le à l'autre parent.</p>
+    <ul class="garanties"><li>Sans inscription</li><li>Rien n'est enregistré</li><li>À imprimer</li></ul>
+  </div>
+
+  <div class="wrap etapes">
+    <!-- 1. rythme -->
+    <section class="etape" aria-labelledby="t1">
+      <div class="etape-tete"><span class="num" aria-hidden="true">1</span><div><h2 id="t1">Comment les enfants alternent pendant l'école&nbsp;?</h2><p>Choisis le rythme prévu dans votre jugement ou votre accord. Chaque carré est un jour, sur 2 semaines.</p></div></div>
+      <div class="rythmes" role="radiogroup" aria-labelledby="t1" id="rythmes"></div>
+    </section>
+
+    <!-- 2. parents -->
+    <section class="etape" aria-labelledby="t2">
+      <div class="etape-tete"><span class="num" aria-hidden="true">2</span><div><h2 id="t2">Les parents</h2><p>Écris les prénoms comme vous les dites aux enfants, et choisis une couleur pour chacun.</p></div></div>
+      <div class="parent">
+        <label for="p1">Premier parent</label>
+        <input type="text" id="p1" value="Maman" maxlength="16" autocomplete="off">
+        <div class="teintes" id="t-a" role="group" aria-label="Couleur du premier parent"></div>
+      </div>
+      <div class="parent">
+        <label for="p2">Deuxième parent</label>
+        <input type="text" id="p2" value="Papa" maxlength="16" autocomplete="off">
+        <div class="teintes" id="t-b" role="group" aria-label="Couleur du deuxième parent"></div>
+      </div>
+      <div id="boxDepart">
+        <p class="q" id="qDepart">Lundi 4 janvier, jour de la rentrée, les enfants sont chez :</p>
+        <div class="choix pleine" data-k="q" role="group" aria-labelledby="qDepart"></div>
+      </div>
+      <p class="q" id="qHeure">À quelle heure se fait le changement&nbsp;?</p>
+      <select id="heure" aria-labelledby="qHeure"></select>
+      <p class="aide">Sert seulement pour l'agenda et le rappel du prochain changement.</p>
+    </section>
+
+    <!-- 3. vacances -->
+    <section class="etape" aria-labelledby="t3">
+      <div class="etape-tete"><span class="num" aria-hidden="true">3</span><div><h2 id="t3">Les vacances scolaires</h2><p>Pendant les vacances, le rythme habituel s'arrête souvent : on les partage.</p></div></div>
+      <p class="q" id="qZone">Ta zone scolaire</p>
+      <div class="choix" data-k="z" role="group" aria-labelledby="qZone">
+        <button type="button" data-v="A">Zone A</button><button type="button" data-v="B">Zone B</button><button type="button" data-v="C">Zone C</button>
+      </div>
+      <details class="zones"><summary>Je ne connais pas ma zone</summary>
+        <p><b>Zone A</b> : académies de Besançon, Bordeaux, Clermont-Ferrand, Dijon, Grenoble, Limoges, Lyon, Poitiers.<br><b>Zone B</b> : Aix-Marseille, Amiens, Lille, Nancy-Metz, Nantes, Nice, Normandie, Orléans-Tours, Reims, Rennes, Strasbourg.<br><b>Zone C</b> : Créteil, Montpellier, Paris, Toulouse, Versailles.</p>
+      </details>
+
+      <p class="q" id="qPetites">Petites vacances (hiver, printemps, Toussaint, Noël)</p>
+      <div class="choix col" data-k="v" role="group" aria-labelledby="qPetites">
+        <button type="button" data-v="moitie">Moitié-moitié<span class="petit">La première moitié chez l'un, la seconde chez l'autre</span></button>
+        <button type="button" data-v="normal">Comme d'habitude<span class="petit">Le rythme de l'école continue</span></button>
+      </div>
+
+      <p class="q" id="qEte">Vacances d'été</p>
+      <div class="choix col" data-k="e" role="group" aria-labelledby="qEte">
+        <button type="button" data-v="moitie">Moitié-moitié<span class="petit">Environ un mois chacun</span></button>
+        <button type="button" data-v="quinz">Par quinzaines<span class="petit">2 semaines chacun, à tour de rôle</span></button>
+        <button type="button" data-v="normal">Comme d'habitude<span class="petit">Le rythme de l'école continue</span></button>
+      </div>
+
+      <div id="boxPremier">
+        <p class="q" id="qPremier">En 2027, la première partie des vacances est pour :</p>
+        <div class="choix pleine" data-k="m" role="group" aria-labelledby="qPremier"></div>
+        <p class="aide">Souvent, un parent a la première moitié les années impaires (2027) et l'autre les années paires. Pour Noël 2026, commencé en 2026, c'est donc l'inverse : la fin de ces vacances, du 1er au 3 janvier, est pour <b class="n-m">Maman</b>.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="resultat" id="resultat" aria-labelledby="tR">
+    <div class="wrap large">
+      <h2 id="tR">Ton calendrier 2027</h2>
+      <p class="resume" id="resume"></p>
+      <ul class="legende" id="legende"></ul>
+      <p class="prochain" id="prochain"></p>
+
+      <div class="vues" role="group" aria-label="Affichage">
+        <button type="button" data-vue="mois" aria-pressed="true">Mois par mois</button>
+        <button type="button" data-vue="annee" aria-pressed="false">Toute l'année</button>
+      </div>
+
+      <div id="vueMois">
+        <div class="nav-mois">
+          <button type="button" id="mPrec" aria-label="Mois précédent">‹</button>
+          <h3 id="mTitre" aria-live="polite"></h3>
+          <button type="button" id="mSuiv" aria-label="Mois suivant">›</button>
+        </div>
+        <div class="grille" id="grille"></div>
+        <ul class="notes-mois" id="notesMois"></ul>
+        <p class="astuce" id="astuce"></p>
+      </div>
+      <div class="annee" id="vueAnnee" hidden></div>
+      <p class="impr" id="impr"></p>
+
+      <div class="actions">
+        <button class="btn plein" type="button" id="imprimer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>Imprimer ou PDF</button>
+        <button class="btn" type="button" id="agenda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Ajouter à mon agenda</button>
+        <button class="btn" type="button" id="partager"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>Envoyer à l'autre parent</button>
+        <button class="btn seyana-btn" type="button" data-feuille="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Un rappel avant chaque échange</button>
+      </div>
+      <p class="rappel">Ce calendrier est une aide : votre jugement ou votre convention parentale reste la référence.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <aside class="seyana">
+      <div class="l"><img src="../assets/seyana-icone.png" alt="" width="52" height="52"><h2>Ne plus jamais rater un changement de garde</h2></div>
+      <p>Ce calendrier, c'est l'année. Seyana, c'est le quotidien : chez qui sont les enfants aujourd'hui, un rappel avant chaque changement de garde, le sac et les infos à transmettre à l'autre parent, et tout ce que tu lui écris en vrac, rangé.</p>
+      <a class="go magasin" href="../app/?c=calendrier" rel="noopener">Essayer Seyana 7 jours</a>
+      <span class="sous">Gratuit pendant 7 jours, sur iPhone et Android.</span>
+    </aside>
+
+    <section class="faq" aria-labelledby="tF">
+      <h2 id="tF">Questions fréquentes</h2>
+      <details><summary>Quel rythme choisir ?</summary><div class="c">
+        <p><b>Une semaine sur deux</b> : le plus courant et le plus simple à suivre. Les enfants passent une semaine entière chez chaque parent.</p>
+        <p><b>2-2-3</b> : souvent conseillé pour les plus jeunes, car ils ne restent jamais plus de 3 jours sans voir un parent. En contrepartie, il y a plus de changements.</p>
+        <p><b>2-2-5-5</b> : chaque parent garde toujours les mêmes jours d'école, ce qui facilite les activités et l'organisation du travail.</p>
+        <p><b>Un week-end sur deux</b> : les enfants vivent chez un parent, l'autre les accueille un week-end sur deux. Ce n'est pas une garde alternée, mais le calendrier fonctionne aussi.</p>
+        <p><b>Sur mesure</b> : pour tout autre accord, tu choisis toi-même chaque jour sur 2 semaines.</p>
+      </div></details>
+      <details><summary>Comment sont partagées les vacances ?</summary><div class="c">
+        <p>Le plus souvent, chaque période est coupée en deux : un parent a la première moitié les années impaires, l'autre les années paires. Pour Noël, c'est l'année où les vacances commencent qui compte. L'été est parfois partagé par quinzaines.</p>
+        <p>Si votre accord prévoit autre chose, choisis « Comme d'habitude » puis touche les jours à changer dans la vue « Mois par mois ».</p>
+      </div></details>
+      <details><summary>Les vacances scolaires 2027</summary><div class="c">
+        <table>
+          <thead><tr><th></th><th>Zone A</th><th>Zone B</th><th>Zone C</th></tr></thead>
+          <tbody>
+            <tr><td>Hiver</td><td>13 févr. – 1er mars</td><td>20 févr. – 8 mars</td><td>6 – 22 févr.</td></tr>
+            <tr><td>Printemps</td><td>10 – 26 avril</td><td>17 avril – 3 mai</td><td>3 – 19 avril</td></tr>
+            <tr><td>Été</td><td colspan="3">3 juillet – 2 septembre</td></tr>
+            <tr><td>Toussaint</td><td colspan="3">23 octobre – 8 novembre</td></tr>
+            <tr><td>Noël</td><td colspan="3">18 décembre 2027 – 3 janvier 2028</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:10px">Les vacances commencent après la classe le premier jour indiqué ; la reprise a lieu le matin du dernier. Pas de classe le vendredi 7 mai 2027 (pont de l'Ascension). Dates de la métropole hors Corse, fixées par les arrêtés du 22 octobre 2025 et du 21 juillet 2026 (<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F31952" rel="noopener">service-public.gouv.fr</a>).</p>
+      </div></details>
+      <details><summary>Comment changer un seul jour ?</summary><div class="c">
+        <p>Dans la vue « Mois par mois », touche le jour : il passe chez l'autre parent et reçoit un contour noir. Touche-le à nouveau pour annuler. Pratique pour la fête des mères, la fête des pères ou un anniversaire.</p>
+      </div></details>
+      <details><summary>Mes informations sont-elles enregistrées ?</summary><div class="c">
+        <p>Non. Le calendrier est calculé sur ton téléphone, et les prénoms ne quittent pas ton appareil, sauf si tu envoies le lien. Nous comptons seulement, de façon anonyme, combien de calendriers sont créés. La Corse et l'outre-mer ne sont pas encore pris en compte.</p>
+      </div></details>
+    </section>
+  </div>
+</main>
+
+<footer class="pied"><div class="wrap">
+  Un outil gratuit de Seyana, l'appli française qui allège la charge mentale.
+  <nav><a href="../test-charge-mentale/">Test de charge mentale</a><a href="../">Découvrir Seyana</a><a href="../outils/">Tous les outils</a><a href="https://newdiepro-maker.github.io/seyana-legal/">Confidentialité</a></nav>
+</div></footer>
+
+<div class="flottant cache" id="flottant"><button type="button" id="voir">Voir mon calendrier</button></div>
+<div class="toast" id="toast" role="status"></div>
+<dialog class="feuille" id="feuille" aria-labelledby="fT">
+  <div class="in">
+    <div class="tete"><img src="../assets/seyana-icone.png" alt="" width="48" height="48"><h2 id="fT">Ton planning de garde, dans ta poche</h2><button type="button" class="x" id="fX" aria-label="Fermer">×</button></div>
+    <p class="intro-f" id="fIntro"></p>
+    <ul>
+      <li><i aria-hidden="true">🔔</i><span><b>Un rappel avant chaque changement de garde</b>, à l'heure que tu choisis.</span></li>
+      <li><i aria-hidden="true">📅</i><span><b>Chez qui sont les enfants, chaque jour</b>, directement dans ton agenda et sur l'accueil.</span></li>
+      <li><i aria-hidden="true">🎒</i><span><b>Le passage de garde</b> : le sac, les infos et le récap à envoyer à l'autre parent.</span></li>
+      <li><i aria-hidden="true">🏖️</i><span><b>Les vacances de ta zone</b>, avec une alerte si des vacances approchent sans garde organisée.</span></li>
+    </ul>
+    <a class="go magasin" href="../app/?c=calendrier" rel="noopener">Essayer Seyana 7 jours</a>
+    <p class="sous">Gratuit pendant 7 jours, puis 4,99 € par mois ou 49,99 € par an. Sans engagement.</p>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  'use strict';
+  var SB = 'https://tgfmqneagykbdyczqnpo.supabase.co', KEY = 'sb_publishable_HDzouNU4pedFqgHc4j3v0Q_2TNoCS6N';
+  function track(ev){ try{ fetch(SB + '/rest/v1/rpc/track_event', {method:'POST', headers:{'apikey':KEY,'Content-Type':'application/json'}, body:JSON.stringify({p_event:ev, p_platform:'web'}), keepalive:true}).catch(function(){}); }catch(e){} }
+  var $ = function(id){ return document.getElementById(id); };
+  function toast(t){ var e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(function(){ e.classList.remove('on'); }, 2600); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  var DAY = 864e5;
+  function D(s){ var p = s.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+  function iso(t){ return new Date(t).toISOString().slice(0, 10); }
+  function dow(t){ return new Date(t).getUTCDay(); }
+  var JOURS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+  var MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+  var MCOURT = ['janv.','févr.','mars','avril','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+  function jour(t){ var d = new Date(t); return (d.getUTCDate() === 1 ? '1er' : d.getUTCDate()); }
+  function long(t){ var d = new Date(t); return JOURS[d.getUTCDay()] + ' ' + jour(t) + ' ' + MOIS[d.getUTCMonth()]; }
+  function court(t){ var d = new Date(t); return jour(t) + ' ' + MCOURT[d.getUTCMonth()]; }
+
+  // vacances : premier et dernier jour sans classe (la veille de la reprise), l'année où elles commencent, et leur nom
+  var VAC = {
+    A:[['2026-12-19','2027-01-03',2026,'Vacances de Noël'],['2027-02-13','2027-02-28',2027,"Vacances d'hiver"],['2027-04-10','2027-04-25',2027,'Vacances de printemps'],['2027-07-03','2027-09-01',2027,"Vacances d'été"],['2027-10-23','2027-11-07',2027,'Vacances de la Toussaint'],['2027-12-18','2028-01-02',2027,'Vacances de Noël']],
+    B:[['2026-12-19','2027-01-03',2026,'Vacances de Noël'],['2027-02-20','2027-03-07',2027,"Vacances d'hiver"],['2027-04-17','2027-05-02',2027,'Vacances de printemps'],['2027-07-03','2027-09-01',2027,"Vacances d'été"],['2027-10-23','2027-11-07',2027,'Vacances de la Toussaint'],['2027-12-18','2028-01-02',2027,'Vacances de Noël']],
+    C:[['2026-12-19','2027-01-03',2026,'Vacances de Noël'],['2027-02-06','2027-02-21',2027,"Vacances d'hiver"],['2027-04-03','2027-04-18',2027,'Vacances de printemps'],['2027-07-03','2027-09-01',2027,"Vacances d'été"],['2027-10-23','2027-11-07',2027,'Vacances de la Toussaint'],['2027-12-18','2028-01-02',2027,'Vacances de Noël']]
+  };
+  var PONT = [D('2027-05-06'), D('2027-05-09')];
+  var FERIES = {'2027-01-01':"Jour de l'an",'2027-03-29':'Lundi de Pâques','2027-05-01':'Fête du travail','2027-05-06':'Ascension','2027-05-08':'Victoire 1945','2027-05-17':'Lundi de Pentecôte','2027-07-14':'Fête nationale','2027-08-15':'Assomption','2027-11-01':'Toussaint','2027-11-11':'Armistice','2027-12-25':'Noël'};
+  var ANCRE = D('2027-01-04'), DEB = D('2027-01-01'), FIN = D('2027-12-31');
+
+  var PAL = [['#8f7dff','#fff','Lavande'],['#ffb27a','#2a1238','Pêche'],['#45d1a3','#062a1f','Menthe'],['#f487c0','#2a0f22','Rose'],['#62b6ff','#062038','Ciel'],['#d8d2f5','#1a1340','Brume']];
+
+  var RYTHMES = [
+    {v:'semaine', t:'Une semaine sur deux', d:"Une semaine entière chez chaque parent. Le plus courant, et le plus simple à suivre.", detail:true},
+    {v:'223', t:'2-2-3', d:"2 jours chez l'un, 2 jours chez l'autre, puis le week-end. La semaine suivante, c'est l'inverse. Les enfants ne restent jamais plus de 3 jours sans voir un parent."},
+    {v:'2255', t:'2-2-5-5', d:"Chaque parent garde toujours les mêmes jours d'école (lundi-mardi pour l'un, mercredi-jeudi pour l'autre), et les week-ends alternent."},
+    {v:'we', t:'Un week-end sur deux', d:"Les enfants vivent chez un parent ; l'autre les accueille un week-end sur deux, du vendredi au dimanche.", detail:true},
+    {v:'perso', t:'Sur mesure', d:"Un autre accord ? Choisis toi-même chaque jour, sur 2 semaines qui se répètent.", detail:true}
+  ];
+
+  var cfg = {r:'semaine', j:5, q:1, ca:0, cb:1, h:18, z:'B', v:'moitie', e:'moitie', m:1, w:1, p:'11111112222222', x:{}};
+  var vue = 'mois', mois = 0;
+  function noms(){ return [($('p1').value || '').trim() || 'Parent 1', ($('p2').value || '').trim() || 'Parent 2']; }
+  function autre(p){ return 3 - p; }
+
+  // le rythme de l'école, sans les vacances
+  function base(t, r){
+    r = r || cfg.r;
+    var p1 = cfg.q, p2 = autre(cfg.q), d = dow(t);
+    var w = Math.floor((t - ANCRE) / DAY / 7), pair = (((w % 2) + 2) % 2) === 0;
+    if(r === 'semaine'){ var a = ANCRE; while(dow(a) !== cfg.j) a -= DAY; var k = Math.floor((t - a) / DAY / 7); return (((k % 2) + 2) % 2) === 0 ? p1 : p2; }
+    if(r === '223'){ if(d === 1 || d === 2) return pair ? p1 : p2; if(d === 3 || d === 4) return pair ? p2 : p1; return pair ? p1 : p2; }
+    if(r === '2255'){ if(d === 1 || d === 2) return p1; if(d === 3 || d === 4) return p2; return pair ? p1 : p2; }
+    if(r === 'we'){ var we = (d === 5 || d === 6 || d === 0); var wk = Math.floor((t - D('2027-01-08')) / DAY / 7), wpair = (((wk % 2) + 2) % 2) === 0; return we && (wpair === (cfg.w === 1)) ? p2 : p1; }
+    var i = Math.floor((t - ANCRE) / DAY), k2 = ((i % 14) + 14) % 14; return +cfg.p[k2] || 1;
+  }
+  function periode(t){ var L = VAC[cfg.z]; for(var i = 0; i < L.length; i++){ var s = D(L[i][0]), e = D(L[i][1]); if(t >= s && t <= e) return {s:s, e:e, an:L[i][2], nom:L[i][3]}; } return null; }
+  function premierDe(an){ return (an % 2 === 1) ? cfg.m : autre(cfg.m); }
+  function qui0(t){
+    var v = periode(t);
+    if(v){
+      var ete = v.nom === "Vacances d'été", mode = ete ? cfg.e : cfg.v, p = premierDe(v.an), i = Math.round((t - v.s) / DAY);
+      if(mode === 'moitie'){ var n = Math.round((v.e - v.s) / DAY) + 1; return i < Math.ceil(n / 2) ? p : autre(p); }
+      if(mode === 'quinz'){ return Math.floor(i / 14) % 2 === 0 ? p : autre(p); }
+    }
+    return base(t);
+  }
+  function qui(t){ var w = qui0(t); return cfg.x[iso(t)] ? autre(w) : w; }
+  function estVac(t){ return !!periode(t) || (t >= PONT[0] && t <= PONT[1]); }
+
+  function appliquerCouleurs(){
+    var s = document.documentElement.style, a = PAL[cfg.ca], b = PAL[cfg.cb];
+    s.setProperty('--ca', a[0]); s.setProperty('--ta', a[1]); s.setProperty('--cb', b[0]); s.setProperty('--tb', b[1]);
+  }
+
+  // --- étape 1 : les rythmes ---
+  function bande(r){
+    var h = '<span class="sem">Semaine 1</span><span class="bande14" aria-hidden="true">', t0 = ANCRE;
+    ['L','M','M','J','V','S','D'].forEach(function(x){ h += '<span class="l">' + x + '</span>'; });
+    for(var i = 0; i < 14; i++){
+      if(i === 7) h += '</span><span class="sem">Semaine 2</span><span class="bande14" aria-hidden="true">';
+      var p = base(t0 + i * DAY, r); h += '<span class="' + (p === 1 ? 'a' : 'b') + '">' + esc(noms()[p - 1].charAt(0).toUpperCase()) + '</span>';
+    }
+    return h + '</span>';
+  }
+  function detailHtml(r){
+    var n = noms();
+    if(r === 'semaine') return '<p class="q" id="qJ">Le changement se fait le :</p><div class="choix" data-k="j" role="group" aria-labelledby="qJ"><button type="button" data-v="1">Lundi</button><button type="button" data-v="5">Vendredi</button><button type="button" data-v="6">Samedi</button><button type="button" data-v="0">Dimanche</button></div><p class="aide">Souvent le vendredi à la sortie de l\'école, ou le lundi matin à l\'entrée.</p>';
+    if(r === 'we') return '<p class="q" id="qW">Premier week-end chez l\'autre parent :</p><div class="choix pleine" data-k="w" role="group" aria-labelledby="qW"><button type="button" data-v="1">8 au 10 janvier</button><button type="button" data-v="0">15 au 17 janvier</button></div>';
+    if(r === 'perso'){
+      var h = '<p class="q">Touche un jour pour changer de parent :</p>', t0 = ANCRE;
+      for(var s = 0; s < 2; s++){
+        h += '<div class="sem">Semaine ' + (s + 1) + '</div><div class="edit14">';
+        for(var i = 0; i < 7; i++){ var k = s * 7 + i, p = +cfg.p[k]; h += '<button type="button" data-k14="' + k + '" class="' + (p === 1 ? 'a' : 'b') + '" aria-label="' + JOURS[(i + 1) % 7] + ' semaine ' + (s + 1) + ' : chez ' + esc(n[p - 1]) + '">' + ['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'][i] + '<small>' + esc(n[p - 1].charAt(0).toUpperCase()) + '</small></button>'; }
+        h += '</div>';
+      }
+      return h + '<p class="aide">Ces 2 semaines se répètent toute l\'année, à partir du lundi 4 janvier.</p>';
+    }
+    return '';
+  }
+  function dessinerRythmes(){
+    var h = '';
+    RYTHMES.forEach(function(R){
+      var on = cfg.r === R.v;
+      h += '<button type="button" role="radio" class="rythme' + (R.detail ? ' avec-detail' : '') + '" data-r="' + R.v + '" aria-checked="' + on + '"><span class="t"><b>' + R.t + '</b><span class="rond" aria-hidden="true"></span></span><span class="d">' + R.d + '</span>' + (R.v === 'perso' && !on ? '' : bande(R.v)) + '</button>';
+      if(on && R.detail) h += '<div class="detail">' + detailHtml(R.v) + '</div>';
+    });
+    $('rythmes').innerHTML = h;
+    marquer();
+  }
+
+  // --- choix (boutons) ---
+  function marquer(){
+    document.querySelectorAll('.choix[data-k]').forEach(function(g){
+      var k = g.dataset.k; g.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(String(cfg[k]) === b.dataset.v)); });
+    });
+  }
+  function boutonsParents(){
+    var n = noms();
+    ['q','m'].forEach(function(k){ var g = document.querySelector('.choix[data-k="' + k + '"]'); g.innerHTML = '<button type="button" data-v="1"><i style="background:var(--ca)"></i>' + esc(n[0]) + '</button><button type="button" data-v="2"><i style="background:var(--cb)"></i>' + esc(n[1]) + '</button>'; });
+    document.querySelectorAll('.n-m').forEach(function(e){ e.textContent = n[cfg.m - 1]; });
+    $('qDepart').textContent = cfg.r === 'we' ? 'Les enfants vivent principalement chez :' : 'Lundi 4 janvier, jour de la rentrée, les enfants sont chez :';
+    $('boxDepart').hidden = cfg.r === 'perso';
+    $('boxPremier').hidden = cfg.v === 'normal' && cfg.e === 'normal';
+    marquer();
+  }
+  function teintes(){
+    ['a','b'].forEach(function(c){
+      var k = 'c' + c, o = c === 'a' ? cfg.cb : cfg.ca, h = '';
+      PAL.forEach(function(P, i){ h += '<button type="button" data-c="' + c + '" data-i="' + i + '" style="background:' + P[0] + '" aria-label="' + P[2] + '" aria-pressed="' + (cfg[k] === i) + '"' + (o === i ? ' disabled' : '') + '></button>'; });
+      $('t-' + c).innerHTML = h;
+    });
+  }
+
+  // --- résultat ---
+  function dessinerResultat(){
+    var n = noms(), c = [0, 0, 0];
+    for(var t = DEB; t <= FIN; t += DAY) c[qui(t)]++;
+    var lab = {semaine:'une semaine sur deux', '223':'rythme 2-2-3', '2255':'rythme 2-2-5-5', we:'un week-end sur deux', perso:'rythme sur mesure'}[cfg.r];
+    $('resume').textContent = cap(lab) + ', zone ' + cfg.z + '. ' + n[0] + ' : ' + c[1] + ' jours, ' + n[1] + ' : ' + c[2] + ' jours.';
+    $('legende').innerHTML = '<li><i class="ia"></i>Chez ' + esc(n[0]) + '</li><li><i class="ib"></i>Chez ' + esc(n[1]) + '</li><li><i class="iv"></i>Vacances scolaires</li><li><u>12</u>&nbsp;Jour férié</li>';
+    var auj = D(iso(Date.now())), dep = Math.max(auj, DEB), x = dep, w0 = qui(x);
+    while(x <= FIN && qui(x) === w0) x += DAY;
+    $('prochain').innerHTML = x <= FIN ? (dep === DEB ? 'Premier changement de 2027 : ' : 'Prochain changement : ') + '<b>' + long(x) + ' à ' + cfg.h + ' h</b>, les enfants vont chez <b>' + esc(n[qui(x) - 1]) + '</b>.' : '';
+    $('impr').textContent = 'Garde 2027 : ' + n[0] + ' et ' + n[1] + ', ' + lab + ', zone ' + cfg.z + '. Souligné : jour férié. Barre jaune : vacances scolaires. Calendrier gratuit de Seyana : seyana.cgdapplication.fr/calendrier-garde-alternee-2027';
+    if(vue === 'mois') dessinerMois(); else dessinerAnnee();
+  }
+  function cap(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
+  function dessinerMois(){
+    var n = noms(), p = Date.UTC(2027, mois, 1), d = Date.UTC(2027, mois + 1, 0), dec = (dow(p) + 6) % 7, h = '', notes = [], vus = {};
+    $('mTitre').textContent = MOIS[mois] + ' 2027';
+    $('mPrec').disabled = mois === 0; $('mSuiv').disabled = mois === 11;
+    ['L','M','M','J','V','S','D'].forEach(function(x){ h += '<div class="js" aria-hidden="true">' + x + '</div>'; });
+    for(var i = 0; i < dec; i++) h += '<div></div>';
+    for(var t = p; t <= d; t += DAY){
+      var w = qui(t), cls = 'j ' + (w === 1 ? 'a' : 'b'), s = iso(t), v = estVac(t), lab = long(t) + ' : chez ' + n[w - 1];
+      if(v) cls += ' v'; if(FERIES[s]) cls += ' fe'; if(cfg.x[s]) cls += ' x'; if(s === iso(Date.now())) cls += ' auj';
+      if(v) lab += ', vacances'; if(FERIES[s]) lab += ', ' + FERIES[s]; if(cfg.x[s]) lab += ', modifié à la main';
+      h += '<button type="button" class="' + cls + '" data-t="' + s + '" aria-label="' + esc(lab) + '"><span>' + new Date(t).getUTCDate() + '</span></button>';
+      var pe = periode(t);
+      if(pe && !vus[pe.nom + pe.an]){
+        vus[pe.nom + pe.an] = 1; var a = Math.max(pe.s, p), b2 = pe.e, parts = [], cur = qui0(a), st = a;
+        for(var u = a; u <= b2 + DAY; u += DAY){ var q = u <= b2 ? qui0(u) : 0; if(q !== cur){ parts.push(court(st) + (u - DAY > st ? ' au ' + court(u - DAY) : '') + ' chez <b>' + esc(n[cur - 1]) + '</b>'); cur = q; st = u; } }
+        var mode = pe.nom === "Vacances d'été" ? cfg.e : cfg.v;
+        notes.push(['v', '<b>' + pe.nom + '</b> (' + court(pe.s) + ' au ' + court(pe.e) + ') : ' + (mode === 'normal' ? 'le rythme habituel continue.' : parts.join(', puis ') + '.')]);
+      }
+      if(FERIES[s]) notes.push(['f', '<b>' + cap(long(t)) + '</b> : ' + FERIES[s] + ', chez ' + esc(n[w - 1]) + '.']);
+    }
+    if(mois === 4) notes.push(['v', '<b>Pont de l\'Ascension</b> : pas de classe du jeudi 6 au dimanche 9 mai.']);
+    $('grille').innerHTML = h;
+    $('notesMois').innerHTML = notes.map(function(x){ return '<li><span class="pt" style="background:' + (x[0] === 'v' ? 'var(--vac)' : 'var(--encre3)') + '"></span><span>' + x[1] + '</span></li>'; }).join('');
+    var nx = Object.keys(cfg.x).length;
+    $('astuce').innerHTML = 'Un jour à changer (fête des mères, anniversaire…) ? Touche-le pour le donner à l\'autre parent.' + (nx ? ' <b>' + nx + ' jour' + (nx > 1 ? 's' : '') + ' modifié' + (nx > 1 ? 's' : '') + '.</b> <button type="button" id="annulerX">Tout annuler</button>' : '');
+  }
+  function dessinerAnnee(){
+    var n = noms(), h = '';
+    for(var m = 0; m < 12; m++){
+      var p = Date.UTC(2027, m, 1), d = Date.UTC(2027, m + 1, 0), dec = (dow(p) + 6) % 7;
+      h += '<div class="mini"><h4>' + MOIS[m] + '</h4><div class="g">';
+      ['L','M','M','J','V','S','D'].forEach(function(x){ h += '<span class="js">' + x + '</span>'; });
+      for(var i = 0; i < dec; i++) h += '<span></span>';
+      for(var t = p; t <= d; t += DAY){ var w = qui(t), s = iso(t); h += '<span class="' + (w === 1 ? 'a' : 'b') + (estVac(t) ? ' v' : '') + (FERIES[s] ? ' fe' : '') + (cfg.x[s] ? ' x' : '') + '" title="' + esc(long(t) + ' : chez ' + n[w - 1]) + '">' + new Date(t).getUTCDate() + '</span>'; }
+      h += '</div></div>';
+    }
+    $('vueAnnee').innerHTML = h;
+  }
+
+  function tout(){ appliquerCouleurs(); dessinerRythmes(); boutonsParents(); teintes(); dessinerResultat(); memo(); }
+
+  // --- interactions ---
+  var compte = false;
+  function compter(){ if(!compte){ compte = true; track('outil_cal_genere'); } }
+  document.addEventListener('click', function(e){
+    var r = e.target.closest('.rythme');
+    if(r){ if(cfg.r !== r.dataset.r){ if(r.dataset.r === 'perso'){ var s = ''; for(var i = 0; i < 14; i++) s += base(ANCRE + i * DAY); cfg.p = s; } cfg.r = r.dataset.r; tout(); compter(); var b = document.querySelector('.rythme[data-r="' + cfg.r + '"]'); if(b) b.focus({preventScroll:true}); } return; }
+    var k14 = e.target.closest('[data-k14]');
+    if(k14){ var k = +k14.dataset.k14, a = cfg.p.split(''); a[k] = a[k] === '1' ? '2' : '1'; cfg.p = a.join(''); tout(); compter(); var f = document.querySelector('[data-k14="' + k + '"]'); if(f) f.focus({preventScroll:true}); return; }
+    var bc = e.target.closest('.choix[data-k] button');
+    if(bc){ var g = bc.closest('.choix'), key = g.dataset.k, v = bc.dataset.v; cfg[key] = /^(j|q|m|w)$/.test(key) ? +v : v; tout(); compter(); return; }
+    var tc = e.target.closest('.teintes button');
+    if(tc && !tc.disabled){ cfg['c' + tc.dataset.c] = +tc.dataset.i; tout(); return; }
+    var j = e.target.closest('.grille .j');
+    if(j){ var s2 = j.dataset.t; if(cfg.x[s2]) delete cfg.x[s2]; else cfg.x[s2] = 1; dessinerResultat(); memo(); compter(); var f2 = document.querySelector('.grille [data-t="' + s2 + '"]'); if(f2) f2.focus({preventScroll:true}); return; }
+    if(e.target.id === 'annulerX'){ cfg.x = {}; dessinerResultat(); memo(); return; }
+    var vb = e.target.closest('.vues button');
+    if(vb){ vue = vb.dataset.vue; document.querySelectorAll('.vues button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === vb)); }); $('vueMois').hidden = vue !== 'mois'; $('vueAnnee').hidden = vue !== 'annee'; dessinerResultat(); return; }
+  });
+  $('mPrec').addEventListener('click', function(){ if(mois > 0){ mois--; dessinerMois(); } });
+  $('mSuiv').addEventListener('click', function(){ if(mois < 11){ mois++; dessinerMois(); } });
+  ['p1','p2'].forEach(function(id){ $(id).addEventListener('input', function(){ dessinerRythmes(); boutonsParents(); dessinerResultat(); memo(); }); });
+  (function(){ var s = $('heure'), h = ''; for(var i = 7; i <= 21; i++) h += '<option value="' + i + '">' + i + ' h</option>'; s.innerHTML = h; s.addEventListener('change', function(){ cfg.h = +s.value; dessinerResultat(); memo(); }); })();
+
+  // --- lien (réglages dans l'adresse) ---
+  function url(){
+    var n = noms(), q = new URLSearchParams({r:cfg.r, j:cfg.j, q:cfg.q, z:cfg.z, v:cfg.v, e:cfg.e, m:cfg.m, w:cfg.w, h:cfg.h, ca:cfg.ca, cb:cfg.cb, a:n[0], b:n[1]});
+    if(cfg.r === 'perso') q.set('p', cfg.p);
+    var x = Object.keys(cfg.x).sort().map(function(s){ return s.slice(5).replace('-', ''); }); if(x.length) q.set('x', x.join('.'));
+    return location.origin + location.pathname + '?' + q.toString();
+  }
+  function memo(){ try{ history.replaceState(null, '', url()); }catch(e){} }
+  (function lire(){
+    var q = new URLSearchParams(location.search), g = function(k, re){ var v = q.get(k); return v && re.test(v) ? v : null; };
+    if(q.get('a')) $('p1').value = q.get('a').slice(0, 16);
+    if(q.get('b')) $('p2').value = q.get('b').slice(0, 16);
+    var v;
+    if((v = g('r', /^(semaine|223|2255|we|perso)$/))) cfg.r = v;
+    if((v = g('j', /^[0156]$/))) cfg.j = +v;
+    if((v = g('q', /^[12]$/))) cfg.q = +v;
+    if((v = g('z', /^[ABC]$/))) cfg.z = v;
+    if((v = g('v', /^(moitie|normal)$/))) cfg.v = v;
+    if((v = g('e', /^(moitie|quinz|normal)$/))) cfg.e = v; else if(cfg.v === 'normal' && q.get('v')) cfg.e = 'normal';
+    if((v = g('m', /^(1|2|1i|1p)$/))) cfg.m = v === '1p' ? 2 : v === '1i' ? 1 : +v;
+    if((v = g('w', /^[01]$/))) cfg.w = +v;
+    if((v = g('h', /^([7-9]|1\d|2[01])$/))) cfg.h = +v;
+    if((v = g('ca', /^[0-5]$/))) cfg.ca = +v;
+    if((v = g('cb', /^[0-5]$/)) && +v !== cfg.ca) cfg.cb = +v; else if(cfg.cb === cfg.ca) cfg.cb = (cfg.ca + 1) % 6;
+    if((v = g('p', /^[12]{14}$/))) cfg.p = v;
+    if((v = g('x', /^\d{4}(\.\d{4})*$/))) v.split('.').forEach(function(s){ var t = '2027-' + s.slice(0, 2) + '-' + s.slice(2); if(/^2027-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(t)) cfg.x[t] = 1; });
+    $('heure').value = String(cfg.h);
+    var now = new Date(); if(now.getUTCFullYear() === 2027) mois = now.getUTCMonth();
+  })();
+
+  // --- actions ---
+  $('agenda').addEventListener('click', function(){
+    var n = noms(), L = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Seyana//Garde 2027//FR','CALSCALE:GREGORIAN','X-WR-CALNAME:Garde des enfants 2027'], t = DEB, k = 0;
+    var f = function(x){ return iso(x).replace(/-/g, ''); }, stamp = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+    while(t <= FIN){
+      var w = qui(t), s = t; while(t + DAY <= FIN && qui(t + DAY) === w) t += DAY;
+      L.push('BEGIN:VEVENT','UID:garde-2027-' + (k++) + '-' + f(s) + '@seyana','DTSTAMP:' + stamp,'DTSTART;VALUE=DATE:' + f(s),'DTEND;VALUE=DATE:' + f(t + DAY),'SUMMARY:Les enfants chez ' + n[w - 1].replace(/[,;\\]/g, ' '),'DESCRIPTION:Changement vers ' + cfg.h + ' h','TRANSP:TRANSPARENT','END:VEVENT');
+      t += DAY;
+    }
+    L.push('END:VCALENDAR');
+    var blob = new Blob([L.join('\r\n')], {type:'text/calendar'}), a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = 'garde-2027.ics'; document.body.appendChild(a); a.click(); a.remove();
+    track('outil_cal_partage'); toast('Ouvre le fichier téléchargé pour l\'ajouter à ton agenda');
+  });
+  $('imprimer').addEventListener('click', function(){
+    track('outil_cal_imprime'); dessinerAnnee();
+    var av = $('vueAnnee').hidden; $('vueAnnee').hidden = false;
+    setTimeout(function(){ window.print(); $('vueAnnee').hidden = av; if(vue === 'mois') dessinerMois(); }, 50);
+  });
+  $('partager').addEventListener('click', function(){
+    var u = url(); track('outil_cal_partage');
+    if(navigator.share){ navigator.share({title:'Calendrier de garde 2027', text:'Voici le calendrier de garde des enfants pour 2027 :', url:u}).catch(function(){}); return; }
+    try{ navigator.clipboard.writeText(u).then(function(){ toast('Lien copié : colle-le dans un message'); }, function(){ window.prompt('Copie ce lien :', u); }); }catch(e){ window.prompt('Copie ce lien :', u); }
+  });
+  document.querySelectorAll('[data-ev]').forEach(function(a){ a.addEventListener('click', function(){ track(a.dataset.ev); }); });
+
+  // bouton « Voir mon calendrier » tant que le calendrier n'est pas à l'écran
+  $('voir').addEventListener('click', function(){ $('resultat').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); });
+  if('IntersectionObserver' in window){
+    var vuR = false, haut = true;
+    var maj = function(){ $('flottant').classList.toggle('cache', vuR || haut); };
+    new IntersectionObserver(function(es){ vuR = es[0].isIntersecting || es[0].boundingClientRect.top < 0; maj(); }).observe($('resultat'));
+    new IntersectionObserver(function(es){ haut = es[0].isIntersecting; maj(); }).observe(document.querySelector('.intro h1'));
+  }
+
+  // Seyana : feuille contextuelle et lien vers le bon store
+  (function(){
+    var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document), and = /Android/.test(ua);
+    var href = ios ? 'https://apps.apple.com/fr/app/id6830648835' : and ? 'https://play.google.com/store/apps/details?id=fr.cgdapplication.seyana&referrer=' + encodeURIComponent('utm_source=site&utm_campaign=calendrier') : '../app/?c=calendrier';
+    document.querySelectorAll('.magasin').forEach(function(a){ a.href = href; a.addEventListener('click', function(){ track(ios ? 'site_clic_appstore' : and ? 'site_clic_play' : 'site_clic_appstore'); }); });
+  })();
+  var RYT = {semaine:'une semaine sur deux', '223':'le 2-2-3', '2255':'le 2-2-5-5', we:'un week-end sur deux', perso:'ton rythme'};
+  function ouvrirFeuille(){
+    var d = $('feuille');
+    $('fIntro').textContent = 'Tu choisis ' + RYT[cfg.r] + ' et ta zone ' + cfg.z + ' dans Seyana, une seule fois. Ensuite, c\'est elle qui y pense.';
+    if(d.showModal){ d.showModal(); } else { d.setAttribute('open', ''); }
+  }
+  document.addEventListener('click', function(e){ if(e.target.closest('[data-feuille]')) ouvrirFeuille(); });
+  $('fX').addEventListener('click', function(){ var d = $('feuille'); if(d.close) d.close(); else d.removeAttribute('open'); });
+  $('feuille').addEventListener('click', function(e){ if(e.target === e.currentTarget && e.currentTarget.close) e.currentTarget.close(); });
+
+  tout();
+  track('outil_cal_vu');
+})();
+</script>
+</body>
+</html>
