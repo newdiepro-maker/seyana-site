@@ -359,7 +359,8 @@ dialog.feuille::backdrop{background:rgba(5,4,15,.7)}
 (function(){
   'use strict';
   var SB = 'https://tgfmqneagykbdyczqnpo.supabase.co', KEY = 'sb_publishable_HDzouNU4pedFqgHc4j3v0Q_2TNoCS6N';
-  function track(ev){ try{ fetch(SB + '/rest/v1/rpc/track_event', {method:'POST', headers:{'apikey':KEY,'Content-Type':'application/json'}, body:JSON.stringify({p_event:ev, p_platform:'web'}), keepalive:true}).catch(function(){}); }catch(e){} }
+  var SRC = (function(){ var q = (new URLSearchParams(location.search).get('s') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 24); try{ if(q) sessionStorage.setItem('sy_src', q); else q = sessionStorage.getItem('sy_src') || ''; }catch(e){} return q || 'direct'; })();
+  function track(ev){ try{ fetch(SB + '/rest/v1/rpc/track_src', {method:'POST', headers:{'apikey':KEY,'Content-Type':'application/json'}, body:JSON.stringify({p_event:ev, p_source:SRC, p_page:'calendrier'}), keepalive:true}).catch(function(){}); }catch(e){} }
   var $ = function(id){ return document.getElementById(id); };
   function toast(t){ var e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(function(){ e.classList.remove('on'); }, 2600); }
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }

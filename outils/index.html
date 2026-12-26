@@ -44,10 +44,12 @@
 <script>
 (function(){
   var SB = 'https://tgfmqneagykbdyczqnpo.supabase.co', KEY = 'sb_publishable_HDzouNU4pedFqgHc4j3v0Q_2TNoCS6N';
-  function track(ev){ try{ fetch(SB + '/rest/v1/rpc/track_event', {method:'POST', headers:{'apikey':KEY,'Content-Type':'application/json'}, body:JSON.stringify({p_event:ev, p_platform:'web'}), keepalive:true}).catch(function(){}); }catch(e){} }
+  var SRC = (function(){ var q = (new URLSearchParams(location.search).get('s') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 24); try{ if(q) sessionStorage.setItem('sy_src', q); else q = sessionStorage.getItem('sy_src') || ''; }catch(e){} return q || 'direct'; })();
+  function track(ev){ try{ fetch(SB + '/rest/v1/rpc/track_src', {method:'POST', headers:{'apikey':KEY,'Content-Type':'application/json'}, body:JSON.stringify({p_event:ev, p_source:SRC, p_page:'outils'}), keepalive:true}).catch(function(){}); }catch(e){} }
   var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document), and = /Android/.test(ua);
   var href = ios ? 'https://apps.apple.com/fr/app/id6830648835' : and ? 'https://play.google.com/store/apps/details?id=fr.cgdapplication.seyana&referrer=' + encodeURIComponent('utm_source=site&utm_campaign=outils') : '../app/?c=outils';
   document.querySelectorAll('.magasin').forEach(function(a){ a.href = href; a.addEventListener('click', function(){ track(and ? 'site_clic_play' : 'site_clic_appstore'); }); });
+  track('outils_vu');
 })();
 </script>
 </body>
