@@ -570,7 +570,7 @@ dialog.feuille::backdrop{background:rgba(5,4,15,.7)}
 
   // --- lien (réglages dans l'adresse) ---
   function url(){
-    var n = noms(), q = new URLSearchParams({r:cfg.r, j:cfg.j, q:cfg.q, z:cfg.z, v:cfg.v, e:cfg.e, m:cfg.m, w:cfg.w, h:cfg.h, ca:cfg.ca, cb:cfg.cb, a:n[0], b:n[1]});
+    var n = noms(), q = new URLSearchParams({r:cfg.r, j:cfg.j, q:cfg.q, z:cfg.z, v:cfg.v, e:cfg.e, m:cfg.m, w:cfg.w, h:cfg.h, ca:cfg.ca, cb:cfg.cb, a:n[0], b:n[1], s:'partage'});
     if(cfg.r === 'perso') q.set('p', cfg.p);
     var x = Object.keys(cfg.x).sort().map(function(s){ return s.slice(5).replace('-', ''); }); if(x.length) q.set('x', x.join('.'));
     return location.origin + location.pathname + '?' + q.toString();
